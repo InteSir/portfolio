@@ -1,27 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@100..900&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --foreground-rgb: 0, 0, 0;
-  --background-start-rgb: 214, 219, 220;
-  --background-end-rgb: 255, 255, 255;
+
+html{
+  --line-color:#e5e7eb;
+}
+/* Klaxon Font Family */
+@font-face {
+  font-family: 'Klaxon Crunchy';
+  src: url('/fonts/klaxon-Crunchy.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --foreground-rgb: 255, 255, 255;
-    --background-start-rgb: 0, 0, 0;
-    --background-end-rgb: 0, 0, 0;
+@font-face {
+  font-family: 'Oughter';
+  src: url('/fonts/Oughter.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'obrazec';
+  src: url('/font/obrazec.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Harlos';
+  src: url('/fonts/Harlos.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Klaxon Smooth';
+  src: url('/fonts/klaxon-Smooth.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Optional: Create a variable font family */
+@font-face {
+  font-family: 'Klaxon';
+  src: url('/fonts/klaxon-Crunchy.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Klaxon';
+  src: url('/fonts/klaxon-Smooth.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* .nav-before {
+  height: 4.5rem;
+  background: #bababa;
+  box-shadow:4px 4px 16px rgba(0,0,0,0.5), -4px -4px 16px rgba(255,255,255,0.05);
+  clip-path: polygon(
+    0 0,
+    100% 0,
+    calc(100% - 20px) 70%,
+    60% 70%,    
+    calc(60% - 20px) 100%,
+    calc(40% + 20px) 100%,
+    40% 70%, 
+    20px 70%
+  );
+} */
+
+.logo-after::after{
+    content: '';
+    width:240px;
+    height:2rem;
+    position: absolute; 
+    bottom:-18px; 
+
+    border-left: 25px solid transparent;
+    border-right: 30px solid transparent;
+    border-top: 30px solid black; 
+
+}
+
+.nav-before::before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+
+    border-left: 0px solid transparent;
+    border-right: 0px solid transparent;
+    border-top:   3rem solid black; 
+
+}
+
+
+@media (min-width: 640px) {
+  .nav-before::before{
+      /* Create angled sides */
+      border-left: 20px solid transparent;
+      border-right: 20px solid transparent;
+      border-top:   4.5rem solid black;
+
+  }
+  .logo-after::after{
+      bottom:-38px; 
+      /* NOTCH TRIANGLE */
+      border-left: 40px solid transparent;
+      border-right: 40px solid transparent;
+      border-top: 35px solid black;
   }
 }
 
-body {
-  color: rgb(var(--foreground-rgb));
-  background: linear-gradient(
-      to bottom,
-      transparent,
-      rgb(var(--background-end-rgb))
-    )
-    rgb(var(--background-start-rgb));
+
+
+
+@layer utilities{
+  .border-hsla {
+    @apply border border-white/20;
+  }
+  .bento-tilt_1 {
+    @apply relative border-hsla col-span-2 overflow-hidden rounded-md transition-transform duration-300 ease-out;
+  }
 }
