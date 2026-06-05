@@ -5,7 +5,6 @@ import SectionHeading from './section-heading';
 import { sendEmail } from '@/actions/sendEmail';
 import SubmitBtn from './submit-btn';
 import { toast, ToastContainer } from 'react-toastify';
-import 'react-toastify/dist/ReactToastify.css';
 import { Mail, MapPin, Phone, Send,Icon } from 'lucide-react';
 import { BsGithub, BsLinkedin, BsTwitter } from 'react-icons/bs';
 import { FaFacebook } from 'react-icons/fa';
