@@ -19,8 +19,8 @@ export default function Project({
   tags,
   imageUrl,
   index=0,
-  githubUrl="#",
-  demoUrl="#"
+  githubUrl,
+  demoUrl,
 }: ProjectProps) {
   const ref = useRef<HTMLElement>(null);
   const { scrollYProgress } = useScroll({
@@ -45,7 +45,7 @@ export default function Project({
             <div className="relative grayscale-[50%] brightness-100 transition-all duration-700 ease-out
                 group-hover:grayscale-0 group-hover:brightness-100  
                 ">
-              <Image src={imageUrl}  quality={95} className='w-full h-auto object-contain'/>
+              <Image src={imageUrl}  quality={95} className='w-full h-auto object-contain' alt={title}/>
             </div>
 
      
