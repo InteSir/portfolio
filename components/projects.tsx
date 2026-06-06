@@ -9,7 +9,7 @@ import { useSectionInView } from '@/lib/hooks';
 export default function Projects() {
   const{ ref } = useSectionInView('Projects',0.25);
   return (
-    <section ref={ref} className='scroll-mt-[8rem] mb-28 max-w-[25rem] md:max-w-[68rem] 2xl:max-w-[100rem]' id='Projects'>
+    <section ref={ref} className='scroll-mt-[8rem] mb-28 max-w-[22rem] md:max-w-[53rem] lg:max-w-[68rem] 2xl:max-w-[100rem]' id='Projects'>
         <SectionHeading >My Projects</SectionHeading>
 
         <div className=" w-full -mt-[5rem] ">

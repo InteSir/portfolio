@@ -122,7 +122,7 @@ export default function IntroHome() {
 
           <a
             className=" backdrop-blur-[4px] p-3 flex items-center gap-2 rounded-md shadow-lg shadow-black/5 outline-none focus:scale-100 hover:scale-110 active:scale-105 transition group cursor-pointer border text-gray-900 border-black/20 dark:text-[#ebe5db] text-sm md:px-7 md:text-lg"
-            href="/CV.pdf"
+            href="/Md_Intesar_Islam_CV.pdf"
             download
           >
             Download CV{' '}

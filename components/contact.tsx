@@ -46,7 +46,7 @@ export default function Contact() {
     <section
       ref={ref}
       id="contact"
-      className="scroll-mt-28 mb-[13rem] sm:mb-27  text-left max-w-[25rem]  md:max-w-[60rem] 2xl:max-w-[100rem] w-full mx-auto"
+      className="scroll-mt-28 mb-[13rem] sm:mb-27  text-left max-w-[22rem]  md:max-w-[53rem] lg:max-w-[60rem] 2xl:max-w-[100rem] w-full mx-auto"
     >
       <SectionHeading>Contact Me</SectionHeading>
 
