@@ -49,7 +49,7 @@ export default function About() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 1.4, duration: 0.8 }}>
 
-              I'm Intesar Islam (Arnab), a passionate <strong> AI</strong> & <strong>Full-Stack Developer</strong> from Dhaka, Bangladesh. With a strong foundation in both front-end and back-end web technologies, I specialize in building <strong>scalable,responsive, and user-friendly</strong> web applications.
+              I'm Intesar Islam (Arnab), a passionate  <strong>Full-Stack Developer</strong> from Dhaka, Bangladesh. With a strong foundation in both front-end and back-end web technologies, I specialize in building <strong>scalable,responsive, and user-friendly</strong> web applications.
                     
               </motion.p>
               <motion.p className="mb-5  text-[1.2rem] 2xl:text-2xl tracking-wide" 
@@ -70,7 +70,7 @@ export default function About() {
 
               <h3 className="font-bold  leading-[3rem] text-3xl mb-4 text-gray-600 2xl:text-4xl dark:text-[#c4b8a8]">Education</h3>
               <p className="font-bold text-[1.1rem] 2xl:text-xl dark:text-[#c4b8a8]">2022-2026: Brac University</p>
-              <p className="text-[1rem]  2xl:text-lg dark:text-[#c4b8a8]">Graduated with a B.Sc. in Computer Science & Engineering (CSE)</p>
+              <p className="text-[1rem]  2xl:text-lg dark:text-[#c4b8a8]">Final-Year B.Sc. in Computer Science & Engineering (CSE)</p>
 
           </motion.div>
 
