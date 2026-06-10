@@ -164,4 +164,5 @@ export const skillsData = [
   "PostgreSQL",
   "Python",
   "JWT",
+  "Docker",
 ] as const;
